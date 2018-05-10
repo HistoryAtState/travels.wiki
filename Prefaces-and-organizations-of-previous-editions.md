@@ -1,8 +1,10 @@
-The current edition is online at https://history.state.gov/departmenthistory/travels.
+The current edition is online at https://history.state.gov/departmenthistory/travels. This page collects prefaces and descriptions of the organization of past editions of this publication.
 
-**Secretaries Travel Abroad** was previously released in print (see Hathi Trust links for 1990 edition, https://catalog.hathitrust.org/Record/011329536 and https://catalog.hathitrust.org/Record/100845382) and online on HO's old website on state.gov (see https://2001-2009.state.gov/r/pa/ho/trvl/c7388.htm, archived January 20, 2009).
+Links to the past editions can be found here:
 
-**Presidential Visits Abroad** was previously released in print (see Hathi Trust link for 1983 edition, https://catalog.hathitrust.org/Record/101643127, and 1990 edition, https://catalog.hathitrust.org/Record/011329545) and on HO's old website on state.gov (see https://2001-2009.state.gov/r/pa/ho/trvl/pres/index.htm, archived January 20, 2009).
+1. **Secretaries Travel Abroad** was previously released in print (see Hathi Trust links for 1990 edition, https://catalog.hathitrust.org/Record/011329536 and https://catalog.hathitrust.org/Record/100845382) and online on HO's old website on state.gov (see https://2001-2009.state.gov/r/pa/ho/trvl/c7388.htm, archived January 20, 2009). 
+
+2. **Presidential Visits Abroad** was previously released in print (see Hathi Trust link for 1983 edition, https://catalog.hathitrust.org/Record/101643127, and 1990 edition, https://catalog.hathitrust.org/Record/011329545) and on HO's old website on state.gov (see https://2001-2009.state.gov/r/pa/ho/trvl/pres/index.htm, archived January 20, 2009).
 
 ## Secretaries Travel Abroad
 
