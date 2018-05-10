@@ -1,3 +1,3 @@
 Welcome to the travels wiki!
 
-- [Previous editions](previous-editions): Prefaces, info about previous editions
+- [Prefaces and organizations of previous editions](prefaces-and-organizations-of-previous-editions)
